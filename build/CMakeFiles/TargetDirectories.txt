@@ -1,0 +1,3 @@
+/home/colton/Documents/spinning_fish/build/CMakeFiles/spinning_fish.dir
+/home/colton/Documents/spinning_fish/build/CMakeFiles/edit_cache.dir
+/home/colton/Documents/spinning_fish/build/CMakeFiles/rebuild_cache.dir
